@@ -1,0 +1,33 @@
+# ===== Java =====
+target/
+*.class
+*.jar
+*.war
+!META-INF/
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Runtime =====
+*.log
+*.pid
+*.pid.*
+app.log
+backend.log
+frontend.log
+
+# ===== Node (frontend) =====
+node_modules/
+dist/
+*.local
+
+# ===== Env =====
+.env
+.env.local
+.env.*.local
